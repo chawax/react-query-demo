@@ -22,7 +22,7 @@
     "@tanstack/react-query-devtools": "5.91.3",
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "14.6.8",
+    "@testing-library/user-event": "14.6.13",
     "@types/jsdom": "27.0.0",
     "@types/node": "24.19.2",
     "@types/react": "19.2.18",
